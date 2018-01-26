@@ -5,7 +5,7 @@
 ## Data augmentation
 
 * Exposure, saturation, hue: 
-* Random flops: 
+* Random flops: [int flip = rand()%2;](https://github.com/pjreddie/darknet/blob/80d9bec20f0a44ab07616215c6eadb2d633492fe/src/data.c#L984)
 
 ## CNN
 
