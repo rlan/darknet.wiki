@@ -6,3 +6,7 @@
 
 * Exposure, saturation, hue: 
 * Random flops: 
+
+## CNN
+
+* Jitter:
