@@ -4,7 +4,7 @@
 
 ## Data augmentation
 
-* Exposure, saturation, hue: 
+* Exposure, saturation, hue: [random_distort_image(sized, hue, saturation, exposure);](https://github.com/pjreddie/darknet/blob/80d9bec20f0a44ab07616215c6eadb2d633492fe/src/data.c#L982)
 * Random flops: [int flip = rand()%2;](https://github.com/pjreddie/darknet/blob/80d9bec20f0a44ab07616215c6eadb2d633492fe/src/data.c#L984)
 
 ## CNN
